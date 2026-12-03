@@ -1,0 +1,17 @@
+### Functional requirement 1: create a short link
+POST http://localhost:5000/shorten
+Content-Type: application/json
+
+{ "url": "https://learn.microsoft.com/aspnet" }
+
+### Functional requirement 2: redirect (replace the code with the one you got)
+GET http://localhost:5000/aB3x9Kq
+
+### Unknown code -> 404
+GET http://localhost:5000/nope123
+
+### Invalid URL -> 400
+POST http://localhost:5000/shorten
+Content-Type: application/json
+
+{ "url": "not-a-url" }
