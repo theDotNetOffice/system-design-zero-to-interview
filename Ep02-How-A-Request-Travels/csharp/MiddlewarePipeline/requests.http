@@ -1,0 +1,5 @@
+### Known code -> 302 redirect (watch the "--> enter / <-- leave" onion in the console)
+GET https://localhost:5001/aB3x9Kq
+
+### Unknown code -> 404
+GET https://localhost:5001/nope123

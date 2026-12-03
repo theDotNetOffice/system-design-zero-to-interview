@@ -1,0 +1,15 @@
+### Start two instances first (two terminals):
+###   dotnet run --project CartApi.Stateful --urls http://localhost:5001
+###   dotnet run --project CartApi.Stateful --urls http://localhost:5002
+### (for the stateless version start Redis: docker run -p 6379:6379 redis, then use CartApi.Stateless)
+
+POST http://localhost:5001/cart/priya/phone
+
+###
+POST http://localhost:5002/cart/priya/cover
+
+###
+GET http://localhost:5001/cart/priya
+
+###
+GET http://localhost:5002/cart/priya
