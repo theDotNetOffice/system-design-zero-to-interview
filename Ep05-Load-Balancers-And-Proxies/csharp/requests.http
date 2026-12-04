@@ -1,0 +1,9 @@
+### Send these through the load balancer (YARP on :8080) and watch which copy answers
+GET http://localhost:8080/
+###
+GET http://localhost:8080/
+###
+GET http://localhost:8080/
+###
+# Health endpoint of one backend directly
+GET http://localhost:5003/health

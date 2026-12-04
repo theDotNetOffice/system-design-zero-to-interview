@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "Backend-5001": { "commandName": "Project", "launchBrowser": false, "applicationUrl": "http://localhost:5001" },
+    "Backend-5002": { "commandName": "Project", "launchBrowser": false, "applicationUrl": "http://localhost:5002" },
+    "Backend-5003": { "commandName": "Project", "launchBrowser": false, "applicationUrl": "http://localhost:5003" }
+  }
+}

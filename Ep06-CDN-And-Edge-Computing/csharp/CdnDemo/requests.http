@@ -1,0 +1,13 @@
+### static file: look at Cache-Control: public, max-age=31536000, immutable
+GET http://localhost:5000/js/app.js
+###
+### public dynamic: s-maxage=60 + ETag
+GET http://localhost:5000/prices
+###
+### send the ETag back → 304 Not Modified, no body (paste the ETag value)
+GET http://localhost:5000/prices
+If-None-Match: "PASTE-ETAG-HERE"
+###
+### private: never cached at the edge
+GET http://localhost:5000/cart
+X-User: priya
